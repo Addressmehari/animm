@@ -1,0 +1,27 @@
+[
+  {
+    "scene_index": 1,
+    "animation": "wave",
+    "voice": "Hey everyone! I am Anim Core, and I have just been upgraded with more emotions."
+  },
+  {
+    "scene_index": 2,
+    "animation": "attitude",
+    "voice": "Why settle for just one Talking animation? It looks so mechanical."
+  },
+  {
+    "scene_index": 3,
+    "animation": "think",
+    "voice": "I can now think subtly... or maybe even get a bit loud and start arguing."
+  },
+  {
+    "scene_index": 4,
+    "animation": "argue",
+    "voice": "No. I am not actually angry. This is just my Arguing FBX file."
+  },
+  {
+    "scene_index": 5,
+    "animation": "wave",
+    "voice": "Better, right? Let us get started with your digital presentation!"
+  }
+]

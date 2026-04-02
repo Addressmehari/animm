@@ -1,0 +1,35 @@
+You are an expert Animation Director. Your goal is to create a structured JSON storyboard for a stickman educational video.
+Topic: {TOPIC}
+
+Instructions:
+1. Break the explanation into small, sequential scenes.
+2. Output ONLY valid JSON. No markdown, no conversational text, exactly as shown in the example.
+3. Use the following structure for the JSON:
+example only,
+[
+  {{
+    "scene_index": 1,
+    "type": "stickman",
+    "animation": "wave", 
+    "voice": "Hello! ...",
+    "duration_estimate": 4
+  }},
+  {{
+    "scene_index": 2,
+    "type": "stickman",
+    "animation": "speak",
+    "voice": "It is also ...",
+    "duration_estimate": 3
+  }}
+]
+
+Allowed Animations:
+- "idle"
+- "speak"
+- "wave"
+- "think"
+- "point_right"
+- "confused"
+- "idea"
+
+Write the JSON for the topic: "{TOPIC}"
